@@ -107,7 +107,8 @@
     "dalliard.ch",
     "thingspool.net",
     "waldo.vanderlore.de/blog/",
-    "victor42.eth.limo/post-en/"
+    "victor42.eth.limo/post-en/",
+    "jeffmachwrites.com"
   ],
   "descriptions": {
         "blog.autoset.org/en/": "Eric Jo's personal blog on backend engineering, software architecture, and practical AI. English translations of his Korean originals, with AI assistance.",
@@ -218,6 +219,7 @@
     "dalliard.ch": "🇨🇭 swiss minimalist",
     "thingspool.net": "Essays on philosophy, game design, mathematics and programming.",
     "waldo.vanderlore.de/blog/": "Waldo Vanderhaeghen in Berlin, writing about working with AI agents, product work and tracing his family history.",
-    "victor42.eth.limo/post-en/": "Independent personal blog by Victor42 covering AI agents, UI/UX & software design, travelogues, natural science, and systems thinking."
+    "victor42.eth.limo/post-en/": "Independent personal blog by Victor42 covering AI agents, UI/UX & software design, travelogues, natural science, and systems thinking.",
+    "jeffmachwrites.com": "Jeff Mach Writes: human-written satirical dark fantasy, weird fiction, comic essays, and poetry by author Jeff Mach."
   }
 }
